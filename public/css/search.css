@@ -1,0 +1,43 @@
+/* === SEARCH PAGE === */
+.search-page {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px 15px;
+}
+
+.search-page h1 {
+    font-size: 1.8rem;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+.search-page .card {
+    border: 1px solid #eee;
+    border-radius: 8px;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.search-page .card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.search-page .card-title a {
+    color: #333;
+    font-weight: 500;
+    text-decoration: none;
+}
+
+.search-page .card-title a:hover {
+    color: #d0021b;
+}
+
+.search-page .card-text {
+    color: #d0021b;
+    font-weight: bold;
+}
+
+.search-page img {
+    height: 200px;
+    object-fit: contain;
+}

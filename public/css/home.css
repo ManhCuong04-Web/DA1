@@ -1,0 +1,39 @@
+/* === HOME PAGE === */
+.banner-km {
+    max-height: 120px;
+    object-fit: cover;
+}
+
+.category-list li {
+    padding: 8px 12px;
+    border-bottom: 1px solid #eee;
+    transition: background-color 0.2s;
+}
+
+.category-list li:hover {
+    background-color: #f8f9fa;
+    border-radius: 5px;
+}
+
+.category-list a {
+    font-size: 1rem;
+    font-weight: 500;
+    color: #333;
+}
+
+.carousel-inner img {
+    max-height: 300px;
+    object-fit: cover;
+}
+
+.highlight-row div {
+    font-size: 0.9rem;
+}
+
+.highlight-row span {
+    font-size: 0.8rem;
+}
+
+.carousel-item {
+    transition: transform 0.5s ease-in-out !important;
+}

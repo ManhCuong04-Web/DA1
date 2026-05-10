@@ -1,0 +1,31 @@
+/* === GLOBAL === */
+html,
+body,
+.container-fluid,
+.navbar,
+.navbar-brand {
+    margin-top: 0 !important;
+    padding-top: 0 !important;
+}
+
+.main-wrapper {
+    max-width: 1800px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+.container-1200 {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+.navbar-brand {
+    padding-left: 0;
+    margin-left: 0;
+}
+
+form .form-control,
+form .btn {
+    font-size: 1rem;
+}
